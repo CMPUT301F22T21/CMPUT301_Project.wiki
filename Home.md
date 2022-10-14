@@ -1,1 +1,10 @@
-Welcome to the CMPUT301_Project wiki!
+# CMPUT 301 Team Project Group 21 Fall 2022
+Welcome to the our wiki!
+
+
+## Members
+
+| Name | CCID | Github Name |
+| --- | --- | --- |
+| Rui Huang | rhung7 | rhuang7 |
+| Wentao Lu | wlu4 | lwt0000 |
