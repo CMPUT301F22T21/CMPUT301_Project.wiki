@@ -17,7 +17,7 @@ Welcome to the our wiki!
 
 ## Project Milestones
 * Part2 -Preparation
-  * [CRC Card](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Part-1-CRC-Card)
-  * [BackLog](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Part-1-BackLog)
-  * [Story Board](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Part-1-Story-Board)
+  * [CRC Card](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Part-2-CRC-Card)
+  * [BackLog](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Part-2-BackLog)
+  * [Story Board](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Part-2-Story-Board)
 * Part3 -Halfway Checkpoint
