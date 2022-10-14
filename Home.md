@@ -8,10 +8,10 @@ Welcome to the our wiki!
 | --- | --- | --- |
 | Rui Huang | rhung7 | rhuang7 |
 | Wentao Lu | wlu4 | lwt0000 |
-|  | kaiyuan7 | kaiiiy |
-|  | yuxing2 | chen |
-|  | shiming2 | Ming031121 |
-|  | xianggua | wxgxiangguagua |
+| Kaiyuan Yang | kaiyuan7 | kaiiiy |
+| Yuxing Chen | yuxing2 | chen |
+| Shiming Zhang | shiming2 | Ming031121 |
+| Xiangguang Wang | xianggua | wxgxiangguagua |
 
 
 
