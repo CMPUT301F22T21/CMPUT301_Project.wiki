@@ -8,3 +8,11 @@ Welcome to the our wiki!
 | --- | --- | --- |
 | Rui Huang | rhung7 | rhuang7 |
 | Wentao Lu | wlu4 | lwt0000 |
+
+
+## Project Milestones
+* Part1
+  * CRC Card
+  * BackLog
+  * Story Board
+* Part2
