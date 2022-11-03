@@ -1,4 +1,4 @@
-# Sprint stage 1
+# Sprint Stage 1
 
 ## Saturday, Oct 29, 2022
 
