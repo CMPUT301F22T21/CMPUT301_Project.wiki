@@ -15,7 +15,10 @@
 * Discuss the use of Github and how to solve difficulties of using Github for cooperation.
 
 ### Tasks assigned (Draft)
-
+Ingredient Storage: Yuxing, Kai
+Meal Plan: Huang, Wentao
+Shopping list: Huang, Wentao
+Recipe: Shiming, Xiangua
 
 ### After discussion
-1. Github synchronized work flow seems to be difficult. project work flow on an on going basis. 
+1. Github synchronized work flow seems to be difficult. project workflow on an on going basis. 
