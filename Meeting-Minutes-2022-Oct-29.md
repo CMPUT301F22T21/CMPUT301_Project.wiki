@@ -20,5 +20,6 @@
 * Shopping list: Huang, Yuxing, Xiangua
 * Recipe: Shiming, Xiangua, Kai
 
+
 ### After discussion
 1. Github synchronized work flow seems to be difficult. project workflow on an on going basis. 
