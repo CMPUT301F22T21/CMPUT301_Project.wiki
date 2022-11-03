@@ -18,3 +18,4 @@
 
 
 ### After discussion
+1. Github synchronized work flow seems to be difficult. project work flow on an on going basis. 
