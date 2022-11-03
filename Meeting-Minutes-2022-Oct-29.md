@@ -16,9 +16,9 @@
 
 ### Tasks assigned (Overview)
 * Ingredient Storage: Yuxing, Kai
-* Meal Plan: Huang, Wentao
-* Shopping list: Huang, Wentao
-* Recipe: Shiming, Xiangua
+* Meal Plan: Huang, Wentao, Shiming
+* Shopping list: Huang, Wentao, Xiangua
+* Recipe: Shiming, Xiangua, Yuxing
 
 ### After discussion
 1. Github synchronized work flow seems to be difficult. project workflow on an on going basis. 
