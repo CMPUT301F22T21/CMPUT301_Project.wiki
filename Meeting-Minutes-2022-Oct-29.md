@@ -14,7 +14,7 @@
 * Distribution of tasks to each team member, evenly distributed if possible. Arrange time management, order of finish commitment for each member.
 * Discuss the use of Github and how to solve difficulties of using Github for cooperation.
 
-### Tasks assigned (Draft)
+### Tasks assigned (Overview)
 * Ingredient Storage: Yuxing, Kai
 * Meal Plan: Huang, Wentao
 * Shopping list: Huang, Wentao
