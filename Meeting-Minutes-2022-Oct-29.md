@@ -9,3 +9,12 @@
 - [x] Yuxing Chen
 - [x] Shiming Zhang 
 - [x] Xiangguang Wang 
+
+### Objective
+* Distribution of tasks to each team member, evenly distributed if possible. Arrange time management, order of finish commitment for each member.
+* Discuss the use of Github and how to solve difficulties of using Github for cooperation.
+
+### Tasks assigned (Draft)
+
+
+### After discussion
