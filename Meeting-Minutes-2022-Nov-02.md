@@ -17,7 +17,7 @@
 ### Tasks assigned (specific for each member)
 * Rui Huang 
 * Wentao Lu 
-* * US 03.01.01
+  * US 03.01.01
 * Kaiyuan Yang 
 * Yuxing Chen
 * Shiming Zhang 
