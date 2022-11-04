@@ -1,6 +1,6 @@
-# Sprint Stage 1
+# Sprint Stage 3
 
-## Saturday, Oct 29, 2022
+## Saturday, Nov 03, 2022
 
 ### Attendance
 - [x] Rui Huang 
