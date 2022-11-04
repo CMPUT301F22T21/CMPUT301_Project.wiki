@@ -21,3 +21,4 @@
 * Xiangguang Wang 
 
 ### After discussion
+project work half done, code runs but has small defects. The rest of part 3 need to be planned.
