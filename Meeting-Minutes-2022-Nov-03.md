@@ -15,7 +15,10 @@
 * combine code, spot defects
 * update GitHub, wiki, backlog accordingly
 
-### Tasks assigned (Draft)
-
-
+### Tasks assigned (project update)
+UML: Huang, Shiming
+test case: Wentao, Huang
+CRC card: Xianggua, Yuxing
+Storuboad: kai
 ### After discussion
+The espresso intent test has difficulty click list item
