@@ -15,10 +15,10 @@
 * Discuss the use of Github and how to solve difficulties of using Github for cooperation.
 
 ### Tasks assigned (Overview)
-* Ingredient Storage: Yuxing, Kai, Wentao
+* Ingredient Storage: Yuxing, Kaiyuan, Wentao
 * Meal Plan: Huang, Wentao, Shiming
 * Shopping list: Huang, Yuxing, Xiangua
-* Recipe: Shiming, Xiangua, Kai
+* Recipe: Shiming, Xiangua, Kaiyuan
 
 
 ### After discussion
