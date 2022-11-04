@@ -11,9 +11,7 @@
 - [x] Xiangguang Wang 
 
 ### Objective
-* Finialized the half way checkout, combine our codes and test it, spot any defects and discuss
-* Update the Github and wiki
-
+* keep track of the project workflow, see the progress so far, discuss further issues
 ### Tasks assigned (specific for each member)
 * Rui Huang 
 * Wentao Lu 
