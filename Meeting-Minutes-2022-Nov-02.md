@@ -1,4 +1,4 @@
-# Sprint Stage 2
+# Sprint Stage 3
 
 ## Wednesday, Nov 2, 2022
 
@@ -17,7 +17,6 @@
 ### Tasks assigned (specific for each member)
 * Rui Huang 
 * Wentao Lu 
-  * US 03.01.01
 * Kaiyuan Yang 
 * Yuxing Chen
 * Shiming Zhang 
