@@ -24,5 +24,6 @@ Welcome to the our wiki!
 
 ## Sprint Stage
 * [Meeting Minutes 2022 Oct 29](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Meeting-Minutes-2022-Oct-29)
+* [Meeting Minutes 2022 Oct 30](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Meeting-Minutes-2022-Oct-30)
 * [Meeting Minutes 2022 Nov 02](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Meeting-Minutes-2022-Nov-02)
-* [Meeting Minutes 2022 Nov 03]()
+* [Meeting Minutes 2022 Nov 03](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Meeting-Minutes-2022-Nov-03)
