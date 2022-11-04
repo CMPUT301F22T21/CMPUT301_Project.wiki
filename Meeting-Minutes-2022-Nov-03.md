@@ -11,7 +11,9 @@
 - [x] Xiangguang Wang 
 
 ### Objective
-* ON GOING
+* address any feedback from TA meeting
+* combine code, spot defects
+* update GitHub, wiki, backlog accordingly
 
 ### Tasks assigned (Draft)
 
