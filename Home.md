@@ -6,7 +6,7 @@ Welcome to the our wiki!
 
 | Name | CCID | Github Name |
 | --- | --- | --- |
-| Rui Huang | rhung7 | rhuang7 |
+| Rui Huang | rhuang7 | rhuang7 |
 | Wentao Lu | wlu4 | lwt0000 |
 | Kaiyuan Yang | kaiyuan7 | kaiiiy |
 | Yuxing Chen | yuxing2 | chen |
