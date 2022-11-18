@@ -19,6 +19,6 @@
 * UML: Huang, Shiming
 * test case: Wentao, Huang
 * CRC card: Xianggua, Yuxing
-* Storuboad: kai
+* Storyboad: kai
 ### After discussion
 The espresso intent test has difficulty click list item
