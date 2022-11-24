@@ -21,6 +21,8 @@ Welcome to the our wiki!
   * [BackLog](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Part-2-BackLog)
   * [Story Board](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Part-2-Story-Board)
 * Part3 -Halfway Checkpoint
+  * See repo for detail
+*Part 4 Final Checkout
 
 ## Sprint Stage
 * [Meeting Minutes 2022 Oct 29](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Meeting-Minutes-2022-Oct-29)
