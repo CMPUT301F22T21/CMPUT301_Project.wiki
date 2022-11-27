@@ -30,3 +30,4 @@ Welcome to the our wiki!
 * [Meeting Minutes 2022 Nov 02](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Meeting-Minutes-2022-Nov-02)
 * [Meeting Minutes 2022 Nov 03](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Meeting-Minutes-2022-Nov-03)
 * [Meeting Minutes 2022 Nov 10](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Meeting-Minutes-2022-Nov-10)
+* [Meeting Minutes 2022 Nov 20](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Meeting-Minutes-2022-Nov-20)
