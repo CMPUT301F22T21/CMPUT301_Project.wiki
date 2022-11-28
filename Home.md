@@ -23,7 +23,8 @@ Welcome to the our wiki!
 * Part3 -Halfway Checkpoint
   * See repo for detail
 * Part 4 Final Checkout
-
+  * [Final version UML](https://github.com/CMPUT301F22T21/CMPUT301_Project/blob/b74549d516d9fd8e4305afe1109e9af50ede7719/doc/UML.pdf)
+  * [Final version StoryBoard](https://github.com/CMPUT301F22T21/CMPUT301_Project/blob/b74549d516d9fd8e4305afe1109e9af50ede7719/doc/Story_board_final_version.pdf)
 ## Sprint Stage
 * [Meeting Minutes 2022 Oct 29](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Meeting-Minutes-2022-Oct-29)
 * [Meeting Minutes 2022 Oct 30](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Meeting-Minutes-2022-Oct-30)
