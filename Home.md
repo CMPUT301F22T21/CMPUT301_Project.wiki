@@ -25,7 +25,7 @@ Welcome to the our wiki!
 * Part 4 Final Checkout
   * [Final version UML](https://github.com/CMPUT301F22T21/CMPUT301_Project/blob/b74549d516d9fd8e4305afe1109e9af50ede7719/doc/UML.pdf)
   * [Final version StoryBoard](https://github.com/CMPUT301F22T21/CMPUT301_Project/blob/b74549d516d9fd8e4305afe1109e9af50ede7719/doc/Story_board_final_version.pdf)
- * [Final version CRC](https://github.com/CMPUT301F22T21/CMPUT301_Project/blob/b74549d516d9fd8e4305afe1109e9af50ede7719/doc/CRC%20cards.pdf)
+  * [Final version CRC](https://github.com/CMPUT301F22T21/CMPUT301_Project/blob/b74549d516d9fd8e4305afe1109e9af50ede7719/doc/CRC%20cards.pdf)
   * [Demo Slides](https://github.com/CMPUT301F22T21/CMPUT301_Project/blob/b74549d516d9fd8e4305afe1109e9af50ede7719/doc/CMPUT301%20LabDemo.pptx)
 ## Sprint Stage
 * [Meeting Minutes 2022 Oct 29](https://github.com/CMPUT301F22T21/CMPUT301_Project/wiki/Meeting-Minutes-2022-Oct-29)
